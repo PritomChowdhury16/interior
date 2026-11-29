@@ -1,0 +1,1355 @@
+{
+  "secret": "66d218c60d77cac16ef436af0a50b97c24f0f347defadcf98a1b96a57e6f0466",
+  "users": [
+    {
+      "id": "usr_designer_elena",
+      "name": "Elena Vance",
+      "email": "demo-designer@spacegenius.studio",
+      "role": "designer",
+      "createdAt": "2026-11-20T05:52:15.309Z",
+      "passwordHash": "5e00c7a1aae27225f74494d9f1267811:95a0101d5387c04d12e2f318a6250e486cef5103ace1062a748e19d05f2da6c97a17f17e622dcee475f9824a6ca2f1eef143d958e83574fdf5cf2057b3191e91"
+    },
+    {
+      "id": "usr_admin_marcus",
+      "name": "Marcus Thorne",
+      "email": "admin@spacegenius.studio",
+      "role": "admin",
+      "createdAt": "2026-11-20T05:52:15.309Z",
+      "passwordHash": "953dd889597156e0991fe44a74c155b2:597e8c2e2ca7df2634c8c27b42dccf1981adda50a028eaa0e9aa741c67b58f6f3f07a62888b8ae30ba0be85a85de4aeb034d51283679ecfe2e6a88eebfae4ce7"
+    },
+    {
+      "id": "usr_client_claire",
+      "name": "Claire Beaumont",
+      "email": "client@kensington.co",
+      "role": "client",
+      "createdAt": "2026-11-20T05:52:15.309Z",
+      "passwordHash": "d72c252d3391ed934bcd3905d0d9c6b2:d5610c55a1a5caec083acf504fc1c364e1964cddda409f30442fadc52253f68636b936c5cbf2ee4aa75691733fb62593a403097cda9c8455c6c567991a6e1ca1"
+    }
+  ],
+  "catalogue": [
+    {
+      "id": "cat_sofa_atelier",
+      "sku": "SG-SOF-01",
+      "name": "Atelier Low-Profile Bouclé Sofa",
+      "brand": "Nordic Form",
+      "category": "Seating",
+      "archetype": "sofa",
+      "width": 2.25,
+      "depth": 0.96,
+      "height": 0.76,
+      "priceUsd": 2150,
+      "defaultFinish": "Ivory Boucle",
+      "materialOptions": [
+        "Ivory Boucle",
+        "Muted Sage",
+        "Charcoal Wool",
+        "Stone Linen"
+      ],
+      "styleTags": [
+        "Warm Minimalist",
+        "Quiet Luxury"
+      ],
+      "description": "Deep-seated architectural three-seater with recessed solid oak plinth.",
+      "altProductId": "cat_sofa_linnea"
+    },
+    {
+      "id": "cat_sofa_linnea",
+      "sku": "SG-SOF-02",
+      "name": "Linnea Tailored Linen Sofa",
+      "brand": "Studio Kanso",
+      "category": "Seating",
+      "archetype": "sofa",
+      "width": 2.05,
+      "depth": 0.9,
+      "height": 0.78,
+      "priceUsd": 1290,
+      "defaultFinish": "Stone Linen",
+      "materialOptions": [
+        "Stone Linen",
+        "Muted Sage",
+        "Charcoal Wool",
+        "Ivory Boucle"
+      ],
+      "styleTags": [
+        "Japandi",
+        "Warm Minimalist"
+      ],
+      "description": "Compact tailored frame in breathable Belgian linen with tapered legs."
+    },
+    {
+      "id": "cat_chair_lounge",
+      "sku": "SG-CHR-01",
+      "name": "Sora Sculpted Oak Lounge Chair",
+      "brand": "Studio Kanso",
+      "category": "Seating",
+      "archetype": "lounge_chair",
+      "width": 0.78,
+      "depth": 0.8,
+      "height": 0.75,
+      "priceUsd": 780,
+      "defaultFinish": "Muted Sage",
+      "materialOptions": [
+        "Muted Sage",
+        "Ivory Boucle",
+        "Charcoal Wool",
+        "White Oak"
+      ],
+      "styleTags": [
+        "Japandi",
+        "Mid-Century Architectural",
+        "Warm Minimalist"
+      ],
+      "description": "Steam-bent oak arm frame paired with wool-bouclé cushions.",
+      "altProductId": "cat_chair_oslo"
+    },
+    {
+      "id": "cat_chair_oslo",
+      "sku": "SG-CHR-02",
+      "name": "Oslo Compact Accent Chair",
+      "brand": "Atelier North",
+      "category": "Seating",
+      "archetype": "lounge_chair",
+      "width": 0.72,
+      "depth": 0.74,
+      "height": 0.74,
+      "priceUsd": 440,
+      "defaultFinish": "Stone Linen",
+      "materialOptions": [
+        "Stone Linen",
+        "Muted Sage",
+        "Charcoal Wool"
+      ],
+      "styleTags": [
+        "Warm Minimalist",
+        "Japandi"
+      ],
+      "description": "Lightweight corner reading chair engineered for compact footprints."
+    },
+    {
+      "id": "cat_coffee_travertine",
+      "sku": "SG-TBL-01",
+      "name": "Monolith Honed Travertine Coffee Table",
+      "brand": "Pietra Studio",
+      "category": "Tables",
+      "archetype": "coffee_table",
+      "width": 1.25,
+      "depth": 0.72,
+      "height": 0.36,
+      "priceUsd": 980,
+      "defaultFinish": "Honed Travertine",
+      "materialOptions": [
+        "Honed Travertine",
+        "White Oak",
+        "Smoked Walnut"
+      ],
+      "styleTags": [
+        "Quiet Luxury",
+        "Warm Minimalist"
+      ],
+      "description": "Architectural bullnose travertine slab resting on twin plinth columns.",
+      "altProductId": "cat_coffee_oak"
+    },
+    {
+      "id": "cat_coffee_oak",
+      "sku": "SG-TBL-02",
+      "name": "Kanso Slatted Oak Coffee Table",
+      "brand": "Studio Kanso",
+      "category": "Tables",
+      "archetype": "coffee_table",
+      "width": 1.15,
+      "depth": 0.65,
+      "height": 0.38,
+      "priceUsd": 460,
+      "defaultFinish": "White Oak",
+      "materialOptions": [
+        "White Oak",
+        "Smoked Walnut"
+      ],
+      "styleTags": [
+        "Japandi",
+        "Warm Minimalist",
+        "Mid-Century Architectural"
+      ],
+      "description": "Solid white oak table with lower architectural magazine shelf."
+    },
+    {
+      "id": "cat_dining_table",
+      "sku": "SG-DIN-01",
+      "name": "Kyoto Trestle Solid Oak Dining Table",
+      "brand": "Studio Kanso",
+      "category": "Tables",
+      "archetype": "dining_table",
+      "width": 2,
+      "depth": 0.96,
+      "height": 0.75,
+      "priceUsd": 1680,
+      "defaultFinish": "White Oak",
+      "materialOptions": [
+        "White Oak",
+        "Smoked Walnut",
+        "Honed Travertine"
+      ],
+      "styleTags": [
+        "Japandi",
+        "Warm Minimalist",
+        "Quiet Luxury"
+      ],
+      "description": "Six-seat architectural dining table with chamfered underside profile.",
+      "altProductId": "cat_dining_compact"
+    },
+    {
+      "id": "cat_dining_compact",
+      "sku": "SG-DIN-02",
+      "name": "Vance 4-Seat Ash Dining Table",
+      "brand": "Atelier North",
+      "category": "Tables",
+      "archetype": "dining_table",
+      "width": 1.55,
+      "depth": 0.88,
+      "height": 0.75,
+      "priceUsd": 890,
+      "defaultFinish": "White Oak",
+      "materialOptions": [
+        "White Oak",
+        "Smoked Walnut"
+      ],
+      "styleTags": [
+        "Warm Minimalist",
+        "Mid-Century Architectural"
+      ],
+      "description": "Clean-lined dining table proportioned for urban apartments."
+    },
+    {
+      "id": "cat_dining_chair",
+      "sku": "SG-DCH-01",
+      "name": "Mila Curved Timber Dining Chair",
+      "brand": "Nordic Form",
+      "category": "Seating",
+      "archetype": "dining_chair",
+      "width": 0.52,
+      "depth": 0.54,
+      "height": 0.79,
+      "priceUsd": 260,
+      "defaultFinish": "Muted Sage",
+      "materialOptions": [
+        "Muted Sage",
+        "Stone Linen",
+        "Charcoal Wool",
+        "White Oak"
+      ],
+      "styleTags": [
+        "Japandi",
+        "Warm Minimalist",
+        "Mid-Century Architectural"
+      ],
+      "description": "Ergonomic wraparound backrest with upholstered seat cushion."
+    },
+    {
+      "id": "cat_credenza_walnut",
+      "sku": "SG-STO-01",
+      "name": "Fluted Timber Architectural Credenza",
+      "brand": "Atelier North",
+      "category": "Storage",
+      "archetype": "credenza",
+      "width": 1.8,
+      "depth": 0.46,
+      "height": 0.72,
+      "priceUsd": 1340,
+      "defaultFinish": "Smoked Walnut",
+      "materialOptions": [
+        "Smoked Walnut",
+        "White Oak",
+        "Charcoal Wool"
+      ],
+      "styleTags": [
+        "Mid-Century Architectural",
+        "Quiet Luxury",
+        "Warm Minimalist"
+      ],
+      "description": "Low-slung media and storage sideboard with recessed brass pulls.",
+      "altProductId": "cat_credenza_oak"
+    },
+    {
+      "id": "cat_credenza_oak",
+      "sku": "SG-STO-02",
+      "name": "Alba Minimalist Oak Console",
+      "brand": "Studio Kanso",
+      "category": "Storage",
+      "archetype": "credenza",
+      "width": 1.55,
+      "depth": 0.42,
+      "height": 0.68,
+      "priceUsd": 790,
+      "defaultFinish": "White Oak",
+      "materialOptions": [
+        "White Oak",
+        "Stone Linen"
+      ],
+      "styleTags": [
+        "Japandi",
+        "Warm Minimalist"
+      ],
+      "description": "Streamlined two-door cabinet with open center acoustic bay."
+    },
+    {
+      "id": "cat_bookshelf",
+      "sku": "SG-STO-03",
+      "name": "Gridline Architectural Shelving Unit",
+      "brand": "Atelier North",
+      "category": "Storage",
+      "archetype": "bookshelf",
+      "width": 1.1,
+      "depth": 0.36,
+      "height": 1.85,
+      "priceUsd": 690,
+      "defaultFinish": "White Oak",
+      "materialOptions": [
+        "White Oak",
+        "Smoked Walnut",
+        "Charcoal Wool"
+      ],
+      "styleTags": [
+        "Mid-Century Architectural",
+        "Warm Minimalist",
+        "Japandi"
+      ],
+      "description": "Open vertical bookcase with slim steel uprights and timber shelves."
+    },
+    {
+      "id": "cat_floor_lamp",
+      "sku": "SG-LGT-01",
+      "name": "Arc Brushed Brass & Linen Floor Lamp",
+      "brand": "Lumiere Studio",
+      "category": "Lighting",
+      "archetype": "floor_lamp",
+      "width": 0.42,
+      "depth": 0.42,
+      "height": 1.72,
+      "priceUsd": 380,
+      "defaultFinish": "Brushed Brass",
+      "materialOptions": [
+        "Brushed Brass",
+        "Charcoal Wool",
+        "Stone Linen"
+      ],
+      "styleTags": [
+        "Quiet Luxury",
+        "Warm Minimalist",
+        "Mid-Century Architectural"
+      ],
+      "description": "Weighted travertine plinth base with diffused Belgian linen shade."
+    },
+    {
+      "id": "cat_pendant_light",
+      "sku": "SG-LGT-02",
+      "name": "Horizon Linear Architectural Pendant",
+      "brand": "Lumiere Studio",
+      "category": "Lighting",
+      "archetype": "pendant_light",
+      "width": 1.3,
+      "depth": 0.22,
+      "height": 0.35,
+      "priceUsd": 540,
+      "defaultFinish": "Brushed Brass",
+      "materialOptions": [
+        "Brushed Brass",
+        "Charcoal Wool"
+      ],
+      "styleTags": [
+        "Warm Minimalist",
+        "Quiet Luxury",
+        "Japandi"
+      ],
+      "description": "Suspended warm-dimming architectural light bar for dining planes."
+    },
+    {
+      "id": "cat_bed_platform",
+      "sku": "SG-BED-01",
+      "name": "Solstice Upholstered Oak Platform Bed",
+      "brand": "Nordic Form",
+      "category": "Bedroom",
+      "archetype": "bed",
+      "width": 1.78,
+      "depth": 2.15,
+      "height": 0.98,
+      "priceUsd": 1850,
+      "defaultFinish": "Stone Linen",
+      "materialOptions": [
+        "Stone Linen",
+        "Ivory Boucle",
+        "Muted Sage",
+        "White Oak"
+      ],
+      "styleTags": [
+        "Warm Minimalist",
+        "Japandi",
+        "Quiet Luxury"
+      ],
+      "description": "Queen architectural timber platform with cushioned linen headboard.",
+      "altProductId": "cat_bed_compact"
+    },
+    {
+      "id": "cat_bed_compact",
+      "sku": "SG-BED-02",
+      "name": "Kanso Low Joinery Timber Bed",
+      "brand": "Studio Kanso",
+      "category": "Bedroom",
+      "archetype": "bed",
+      "width": 1.68,
+      "depth": 2.08,
+      "height": 0.88,
+      "priceUsd": 1120,
+      "defaultFinish": "White Oak",
+      "materialOptions": [
+        "White Oak",
+        "Smoked Walnut"
+      ],
+      "styleTags": [
+        "Japandi",
+        "Warm Minimalist"
+      ],
+      "description": "Mortise-and-tenon oak bed frame engineered for serene low sightlines."
+    },
+    {
+      "id": "cat_nightstand",
+      "sku": "SG-BED-03",
+      "name": "Cove Floating-Base Nightstand",
+      "brand": "Studio Kanso",
+      "category": "Bedroom",
+      "archetype": "nightstand",
+      "width": 0.52,
+      "depth": 0.44,
+      "height": 0.52,
+      "priceUsd": 340,
+      "defaultFinish": "White Oak",
+      "materialOptions": [
+        "White Oak",
+        "Smoked Walnut",
+        "Honed Travertine"
+      ],
+      "styleTags": [
+        "Japandi",
+        "Warm Minimalist",
+        "Quiet Luxury"
+      ],
+      "description": "Single-drawer bedside table with soft-close timber glide."
+    },
+    {
+      "id": "cat_desk_studio",
+      "sku": "SG-WRK-01",
+      "name": "Draftsman Solid Timber Studio Desk",
+      "brand": "Atelier North",
+      "category": "Workspace",
+      "archetype": "desk",
+      "width": 1.45,
+      "depth": 0.72,
+      "height": 0.75,
+      "priceUsd": 790,
+      "defaultFinish": "White Oak",
+      "materialOptions": [
+        "White Oak",
+        "Smoked Walnut",
+        "Charcoal Wool"
+      ],
+      "styleTags": [
+        "Mid-Century Architectural",
+        "Warm Minimalist",
+        "Japandi"
+      ],
+      "description": "Concealed cable trough worktable proportioned for architectural studios."
+    },
+    {
+      "id": "cat_office_chair",
+      "sku": "SG-WRK-02",
+      "name": "Ergo Atelier Wool Task Chair",
+      "brand": "Nordic Form",
+      "category": "Workspace",
+      "archetype": "office_chair",
+      "width": 0.62,
+      "depth": 0.62,
+      "height": 0.88,
+      "priceUsd": 490,
+      "defaultFinish": "Charcoal Wool",
+      "materialOptions": [
+        "Charcoal Wool",
+        "Muted Sage",
+        "Stone Linen"
+      ],
+      "styleTags": [
+        "Warm Minimalist",
+        "Mid-Century Architectural"
+      ],
+      "description": "Breathable woven wool task seat with synchronized lumbar tilt."
+    },
+    {
+      "id": "cat_rug_handwoven",
+      "sku": "SG-DEC-01",
+      "name": "Siena Hand-Loomed Wool Area Rug (2.4 × 3.2m)",
+      "brand": "Atelier Textile",
+      "category": "Rugs & Decor",
+      "archetype": "rug",
+      "width": 3.1,
+      "depth": 2.3,
+      "height": 0.03,
+      "priceUsd": 590,
+      "defaultFinish": "Stone Linen",
+      "materialOptions": [
+        "Stone Linen",
+        "Ivory Boucle",
+        "Muted Sage"
+      ],
+      "styleTags": [
+        "Warm Minimalist",
+        "Japandi",
+        "Quiet Luxury"
+      ],
+      "description": "Unbleached New Zealand wool flatweave grounding main seating planes."
+    },
+    {
+      "id": "cat_plant_olive",
+      "sku": "SG-DEC-02",
+      "name": "Architectural Olive Tree in Limestone Vessel",
+      "brand": "Botanica Form",
+      "category": "Rugs & Decor",
+      "archetype": "plant",
+      "width": 0.56,
+      "depth": 0.56,
+      "height": 1.65,
+      "priceUsd": 210,
+      "defaultFinish": "Honed Travertine",
+      "materialOptions": [
+        "Honed Travertine",
+        "Muted Sage"
+      ],
+      "styleTags": [
+        "Warm Minimalist",
+        "Japandi",
+        "Quiet Luxury"
+      ],
+      "description": "Sculptural indoor olive tree potted in matte stone planter."
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_kensington_living",
+      "ownerId": "usr_designer_elena",
+      "ownerName": "Elena Vance",
+      "name": "Kensington Sunlit Living",
+      "roomType": "Living Room",
+      "stylePreference": "Warm Minimalist",
+      "budgetUsd": 7800,
+      "dimensions": {
+        "width": 5.8,
+        "depth": 4.4,
+        "height": 3
+      },
+      "constraints": {
+        "doorWall": "south",
+        "windowWall": "west",
+        "seatingCapacity": 4,
+        "workFromHome": false,
+        "accessiblePaths": true
+      },
+      "finishes": {
+        "wallColor": "#F3EFE6",
+        "floorMaterial": "white_oak",
+        "lightingPreset": "golden_hour",
+        "lampIntensity": 1.15
+      },
+      "items": [
+        {
+          "id": "item_mwokaxfw_irjtx",
+          "catalogueId": "cat_rug_handwoven",
+          "name": "Siena Hand-Loomed Wool Area Rug (2.4 × 3.2m)",
+          "archetype": "rug",
+          "category": "Rugs & Decor",
+          "x": -0.15,
+          "z": 0.1,
+          "rotationY": 0,
+          "width": 3.1,
+          "depth": 2.3,
+          "height": 0.03,
+          "materialFinish": "Stone Linen",
+          "unitPrice": 590,
+          "placementReason": "Frames the primary conversation seating zone"
+        },
+        {
+          "id": "item_mwokaxfw_qa85s",
+          "catalogueId": "cat_sofa_atelier",
+          "name": "Atelier Low-Profile Bouclé Sofa",
+          "archetype": "sofa",
+          "category": "Seating",
+          "x": -0.2,
+          "z": -1.35,
+          "rotationY": 0,
+          "width": 2.25,
+          "depth": 0.96,
+          "height": 0.76,
+          "materialFinish": "Ivory Boucle",
+          "unitPrice": 2150,
+          "placementReason": "Faces south media plane while keeping west glazing unobstructed"
+        },
+        {
+          "id": "item_mwokaxfw_hx2bk",
+          "catalogueId": "cat_coffee_travertine",
+          "name": "Monolith Honed Travertine Coffee Table",
+          "archetype": "coffee_table",
+          "category": "Tables",
+          "x": -0.2,
+          "z": -0.2,
+          "rotationY": 0,
+          "width": 1.25,
+          "depth": 0.72,
+          "height": 0.36,
+          "materialFinish": "Honed Travertine",
+          "unitPrice": 980,
+          "placementReason": "45cm ergonomic reach from sofa edge"
+        },
+        {
+          "id": "item_mwokaxfw_vxavz",
+          "catalogueId": "cat_chair_lounge",
+          "name": "Sora Sculpted Oak Lounge Chair",
+          "archetype": "lounge_chair",
+          "category": "Seating",
+          "x": 1.65,
+          "z": 0.25,
+          "rotationY": -2.234021442552742,
+          "width": 0.78,
+          "depth": 0.8,
+          "height": 0.75,
+          "materialFinish": "Muted Sage",
+          "unitPrice": 780,
+          "placementReason": "Angled conversational anchor capturing afternoon light"
+        },
+        {
+          "id": "item_mwokaxfw_gceo2",
+          "catalogueId": "cat_credenza_walnut",
+          "name": "Fluted Timber Architectural Credenza",
+          "archetype": "credenza",
+          "category": "Storage",
+          "x": -0.2,
+          "z": 1.78,
+          "rotationY": 3.141592653589793,
+          "width": 1.8,
+          "depth": 0.46,
+          "height": 0.72,
+          "materialFinish": "Smoked Walnut",
+          "unitPrice": 1340,
+          "placementReason": "Balances north sofa elevation on south wall"
+        },
+        {
+          "id": "item_mwokaxfw_tmc25",
+          "catalogueId": "cat_floor_lamp",
+          "name": "Arc Brushed Brass & Linen Floor Lamp",
+          "archetype": "floor_lamp",
+          "category": "Lighting",
+          "x": -2.25,
+          "z": -1.65,
+          "rotationY": 0.4363323129985824,
+          "width": 0.42,
+          "depth": 0.42,
+          "height": 1.72,
+          "materialFinish": "Brushed Brass",
+          "unitPrice": 380,
+          "placementReason": "Warm corner reading illumination"
+        },
+        {
+          "id": "item_mwokaxfw_77z2x",
+          "catalogueId": "cat_plant_olive",
+          "name": "Architectural Olive Tree in Limestone Vessel",
+          "archetype": "plant",
+          "category": "Rugs & Decor",
+          "x": 2.25,
+          "z": -1.65,
+          "rotationY": 0,
+          "width": 0.56,
+          "depth": 0.56,
+          "height": 1.65,
+          "materialFinish": "Honed Travertine",
+          "unitPrice": 210,
+          "placementReason": "Organic height counterpoint near window axis"
+        }
+      ],
+      "palette": [
+        {
+          "name": "Limewash Ivory",
+          "hex": "#F3EFE6",
+          "role": "Primary Wall Plaster"
+        },
+        {
+          "name": "Muted Sage",
+          "hex": "#4C6654",
+          "role": "Accent Upholstery"
+        },
+        {
+          "name": "Honed Travertine",
+          "hex": "#DDD4C4",
+          "role": "Stone Focal Table"
+        },
+        {
+          "name": "Smoked Walnut",
+          "hex": "#6F5038",
+          "role": "Architectural Millwork"
+        }
+      ],
+      "optimizerRationale": "Primary seating is anchored along the north structural plane with 1.05m unobstructed circulation from the south entry door toward the west glazing aperture.",
+      "revisions": [
+        {
+          "id": "rev_kensington_v1",
+          "label": "Option A · Travertine & Ivory",
+          "createdAt": "2026-11-20T05:52:15.308Z",
+          "note": "Initial architectural specification with honed travertine focal table.",
+          "items": [
+            {
+              "id": "item_mwokaxfw_irjtx",
+              "catalogueId": "cat_rug_handwoven",
+              "name": "Siena Hand-Loomed Wool Area Rug (2.4 × 3.2m)",
+              "archetype": "rug",
+              "category": "Rugs & Decor",
+              "x": -0.15,
+              "z": 0.1,
+              "rotationY": 0,
+              "width": 3.1,
+              "depth": 2.3,
+              "height": 0.03,
+              "materialFinish": "Stone Linen",
+              "unitPrice": 590,
+              "placementReason": "Frames the primary conversation seating zone"
+            },
+            {
+              "id": "item_mwokaxfw_qa85s",
+              "catalogueId": "cat_sofa_atelier",
+              "name": "Atelier Low-Profile Bouclé Sofa",
+              "archetype": "sofa",
+              "category": "Seating",
+              "x": -0.2,
+              "z": -1.35,
+              "rotationY": 0,
+              "width": 2.25,
+              "depth": 0.96,
+              "height": 0.76,
+              "materialFinish": "Ivory Boucle",
+              "unitPrice": 2150,
+              "placementReason": "Faces south media plane while keeping west glazing unobstructed"
+            },
+            {
+              "id": "item_mwokaxfw_hx2bk",
+              "catalogueId": "cat_coffee_travertine",
+              "name": "Monolith Honed Travertine Coffee Table",
+              "archetype": "coffee_table",
+              "category": "Tables",
+              "x": -0.2,
+              "z": -0.2,
+              "rotationY": 0,
+              "width": 1.25,
+              "depth": 0.72,
+              "height": 0.36,
+              "materialFinish": "Honed Travertine",
+              "unitPrice": 980,
+              "placementReason": "45cm ergonomic reach from sofa edge"
+            },
+            {
+              "id": "item_mwokaxfw_vxavz",
+              "catalogueId": "cat_chair_lounge",
+              "name": "Sora Sculpted Oak Lounge Chair",
+              "archetype": "lounge_chair",
+              "category": "Seating",
+              "x": 1.65,
+              "z": 0.25,
+              "rotationY": -2.234021442552742,
+              "width": 0.78,
+              "depth": 0.8,
+              "height": 0.75,
+              "materialFinish": "Muted Sage",
+              "unitPrice": 780,
+              "placementReason": "Angled conversational anchor capturing afternoon light"
+            },
+            {
+              "id": "item_mwokaxfw_gceo2",
+              "catalogueId": "cat_credenza_walnut",
+              "name": "Fluted Timber Architectural Credenza",
+              "archetype": "credenza",
+              "category": "Storage",
+              "x": -0.2,
+              "z": 1.78,
+              "rotationY": 3.141592653589793,
+              "width": 1.8,
+              "depth": 0.46,
+              "height": 0.72,
+              "materialFinish": "Smoked Walnut",
+              "unitPrice": 1340,
+              "placementReason": "Balances north sofa elevation on south wall"
+            },
+            {
+              "id": "item_mwokaxfw_tmc25",
+              "catalogueId": "cat_floor_lamp",
+              "name": "Arc Brushed Brass & Linen Floor Lamp",
+              "archetype": "floor_lamp",
+              "category": "Lighting",
+              "x": -2.25,
+              "z": -1.65,
+              "rotationY": 0.4363323129985824,
+              "width": 0.42,
+              "depth": 0.42,
+              "height": 1.72,
+              "materialFinish": "Brushed Brass",
+              "unitPrice": 380,
+              "placementReason": "Warm corner reading illumination"
+            },
+            {
+              "id": "item_mwokaxfw_77z2x",
+              "catalogueId": "cat_plant_olive",
+              "name": "Architectural Olive Tree in Limestone Vessel",
+              "archetype": "plant",
+              "category": "Rugs & Decor",
+              "x": 2.25,
+              "z": -1.65,
+              "rotationY": 0,
+              "width": 0.56,
+              "depth": 0.56,
+              "height": 1.65,
+              "materialFinish": "Honed Travertine",
+              "unitPrice": 210,
+              "placementReason": "Organic height counterpoint near window axis"
+            }
+          ],
+          "finishes": {
+            "wallColor": "#F3EFE6",
+            "floorMaterial": "white_oak",
+            "lightingPreset": "golden_hour",
+            "lampIntensity": 1.15
+          },
+          "palette": [
+            {
+              "name": "Limewash Ivory",
+              "hex": "#F3EFE6",
+              "role": "Primary Wall Plaster"
+            },
+            {
+              "name": "Muted Sage",
+              "hex": "#4C6654",
+              "role": "Accent Upholstery"
+            },
+            {
+              "name": "Honed Travertine",
+              "hex": "#DDD4C4",
+              "role": "Stone Focal Table"
+            },
+            {
+              "name": "Smoked Walnut",
+              "hex": "#6F5038",
+              "role": "Architectural Millwork"
+            }
+          ],
+          "rationale": "Balanced travertine + smoked walnut hierarchy under $7,800 target."
+        },
+        {
+          "id": "rev_kensington_v2",
+          "label": "Option B · Value Oak Edition",
+          "createdAt": "2026-11-20T05:52:15.308Z",
+          "note": "Cost-engineered oak coffee table and tailored linen sofa (-$1,930 savings).",
+          "items": [
+            {
+              "id": "item_mwokaxfx_4vqdb",
+              "catalogueId": "cat_rug_handwoven",
+              "name": "Siena Hand-Loomed Wool Area Rug (2.4 × 3.2m)",
+              "archetype": "rug",
+              "category": "Rugs & Decor",
+              "x": -0.15,
+              "z": 0.1,
+              "rotationY": 0,
+              "width": 3.1,
+              "depth": 2.3,
+              "height": 0.03,
+              "materialFinish": "Stone Linen",
+              "unitPrice": 590
+            },
+            {
+              "id": "item_mwokaxfx_ksh25",
+              "catalogueId": "cat_sofa_linnea",
+              "name": "Linnea Tailored Linen Sofa",
+              "archetype": "sofa",
+              "category": "Seating",
+              "x": -0.2,
+              "z": -1.35,
+              "rotationY": 0,
+              "width": 2.05,
+              "depth": 0.9,
+              "height": 0.78,
+              "materialFinish": "Stone Linen",
+              "unitPrice": 1290
+            },
+            {
+              "id": "item_mwokaxfx_kt7zz",
+              "catalogueId": "cat_coffee_oak",
+              "name": "Kanso Slatted Oak Coffee Table",
+              "archetype": "coffee_table",
+              "category": "Tables",
+              "x": -0.2,
+              "z": -0.2,
+              "rotationY": 0,
+              "width": 1.15,
+              "depth": 0.65,
+              "height": 0.38,
+              "materialFinish": "White Oak",
+              "unitPrice": 460
+            },
+            {
+              "id": "item_mwokaxfx_75cc0",
+              "catalogueId": "cat_chair_oslo",
+              "name": "Oslo Compact Accent Chair",
+              "archetype": "lounge_chair",
+              "category": "Seating",
+              "x": 1.65,
+              "z": 0.25,
+              "rotationY": -2.234021442552742,
+              "width": 0.72,
+              "depth": 0.74,
+              "height": 0.74,
+              "materialFinish": "Muted Sage",
+              "unitPrice": 440
+            },
+            {
+              "id": "item_mwokaxfx_zvkve",
+              "catalogueId": "cat_credenza_oak",
+              "name": "Alba Minimalist Oak Console",
+              "archetype": "credenza",
+              "category": "Storage",
+              "x": -0.2,
+              "z": 1.78,
+              "rotationY": 3.141592653589793,
+              "width": 1.55,
+              "depth": 0.42,
+              "height": 0.68,
+              "materialFinish": "White Oak",
+              "unitPrice": 790
+            },
+            {
+              "id": "item_mwokaxfx_j1rqg",
+              "catalogueId": "cat_floor_lamp",
+              "name": "Arc Brushed Brass & Linen Floor Lamp",
+              "archetype": "floor_lamp",
+              "category": "Lighting",
+              "x": -2.25,
+              "z": -1.65,
+              "rotationY": 0.4363323129985824,
+              "width": 0.42,
+              "depth": 0.42,
+              "height": 1.72,
+              "materialFinish": "Brushed Brass",
+              "unitPrice": 380
+            },
+            {
+              "id": "item_mwokaxfx_w51ae",
+              "catalogueId": "cat_plant_olive",
+              "name": "Architectural Olive Tree in Limestone Vessel",
+              "archetype": "plant",
+              "category": "Rugs & Decor",
+              "x": 2.25,
+              "z": -1.65,
+              "rotationY": 0,
+              "width": 0.56,
+              "depth": 0.56,
+              "height": 1.65,
+              "materialFinish": "Honed Travertine",
+              "unitPrice": 210
+            }
+          ],
+          "finishes": {
+            "wallColor": "#F5F2EB",
+            "floorMaterial": "white_oak",
+            "lightingPreset": "daylight",
+            "lampIntensity": 1
+          },
+          "palette": [
+            {
+              "name": "Warm Chalk",
+              "hex": "#F5F2EB",
+              "role": "Primary Wall"
+            },
+            {
+              "name": "European Oak",
+              "hex": "#C8AC85",
+              "role": "Timber Continuity"
+            },
+            {
+              "name": "Muted Sage",
+              "hex": "#4C6654",
+              "role": "Accent Chair"
+            },
+            {
+              "name": "Belgian Linen",
+              "hex": "#D7D1C5",
+              "role": "Sofa Upholstery"
+            }
+          ],
+          "rationale": "Maximizes budget headroom by $1,930 while preserving identical spatial ergonomics."
+        }
+      ],
+      "approvalStatus": "in_review",
+      "approvalHistory": [
+        {
+          "id": "appr_1",
+          "authorName": "Elena Vance",
+          "authorRole": "designer",
+          "message": "Submitted Option A specification for Kensington residence review.",
+          "statusSnapshot": "in_review",
+          "createdAt": "2026-11-20T05:52:15.308Z"
+        }
+      ],
+      "shareToken": "kensington-living-demo",
+      "updatedAt": "2026-11-20T05:52:15.308Z",
+      "createdAt": "2026-11-20T05:52:15.308Z"
+    },
+    {
+      "id": "proj_kyoto_dining",
+      "ownerId": "usr_designer_elena",
+      "ownerName": "Elena Vance",
+      "name": "Kyoto Timber Dining Pavilion",
+      "roomType": "Dining Room",
+      "stylePreference": "Japandi",
+      "budgetUsd": 5200,
+      "dimensions": {
+        "width": 4.8,
+        "depth": 3.9,
+        "height": 2.85
+      },
+      "constraints": {
+        "doorWall": "south",
+        "windowWall": "west",
+        "seatingCapacity": 4,
+        "workFromHome": false,
+        "accessiblePaths": true
+      },
+      "finishes": {
+        "wallColor": "#EFECE4",
+        "floorMaterial": "white_oak",
+        "lightingPreset": "daylight",
+        "lampIntensity": 1.1
+      },
+      "items": [
+        {
+          "id": "item_mwokaxfw_dh7ul",
+          "catalogueId": "cat_rug_handwoven",
+          "name": "Siena Hand-Loomed Wool Area Rug (2.4 × 3.2m)",
+          "archetype": "rug",
+          "category": "Rugs & Decor",
+          "x": 0,
+          "z": 0,
+          "rotationY": 0,
+          "width": 3.1,
+          "depth": 2.3,
+          "height": 0.03,
+          "materialFinish": "Stone Linen",
+          "unitPrice": 590
+        },
+        {
+          "id": "item_mwokaxfx_k00z2",
+          "catalogueId": "cat_dining_table",
+          "name": "Kyoto Trestle Solid Oak Dining Table",
+          "archetype": "dining_table",
+          "category": "Tables",
+          "x": 0,
+          "z": 0,
+          "rotationY": 0,
+          "width": 2,
+          "depth": 0.96,
+          "height": 0.75,
+          "materialFinish": "White Oak",
+          "unitPrice": 1680
+        },
+        {
+          "id": "item_mwokaxfx_hrhlh",
+          "catalogueId": "cat_dining_chair",
+          "name": "Mila Curved Timber Dining Chair",
+          "archetype": "dining_chair",
+          "category": "Seating",
+          "x": -0.52,
+          "z": -0.78,
+          "rotationY": 0,
+          "width": 0.52,
+          "depth": 0.54,
+          "height": 0.79,
+          "materialFinish": "Muted Sage",
+          "unitPrice": 260
+        },
+        {
+          "id": "item_mwokaxfx_fp9zl",
+          "catalogueId": "cat_dining_chair",
+          "name": "Mila Curved Timber Dining Chair",
+          "archetype": "dining_chair",
+          "category": "Seating",
+          "x": 0.52,
+          "z": -0.78,
+          "rotationY": 0,
+          "width": 0.52,
+          "depth": 0.54,
+          "height": 0.79,
+          "materialFinish": "Muted Sage",
+          "unitPrice": 260
+        },
+        {
+          "id": "item_mwokaxfx_ny1m0",
+          "catalogueId": "cat_dining_chair",
+          "name": "Mila Curved Timber Dining Chair",
+          "archetype": "dining_chair",
+          "category": "Seating",
+          "x": -0.52,
+          "z": 0.78,
+          "rotationY": 3.141592653589793,
+          "width": 0.52,
+          "depth": 0.54,
+          "height": 0.79,
+          "materialFinish": "Muted Sage",
+          "unitPrice": 260
+        },
+        {
+          "id": "item_mwokaxfx_qsbpv",
+          "catalogueId": "cat_dining_chair",
+          "name": "Mila Curved Timber Dining Chair",
+          "archetype": "dining_chair",
+          "category": "Seating",
+          "x": 0.52,
+          "z": 0.78,
+          "rotationY": 3.141592653589793,
+          "width": 0.52,
+          "depth": 0.54,
+          "height": 0.79,
+          "materialFinish": "Muted Sage",
+          "unitPrice": 260
+        },
+        {
+          "id": "item_mwokaxfx_kfsmu",
+          "catalogueId": "cat_pendant_light",
+          "name": "Horizon Linear Architectural Pendant",
+          "archetype": "pendant_light",
+          "category": "Lighting",
+          "x": 0,
+          "z": 0,
+          "rotationY": 0,
+          "width": 1.3,
+          "depth": 0.22,
+          "height": 0.35,
+          "materialFinish": "Brushed Brass",
+          "unitPrice": 540
+        },
+        {
+          "id": "item_mwokaxfx_ikeej",
+          "catalogueId": "cat_credenza_oak",
+          "name": "Alba Minimalist Oak Console",
+          "archetype": "credenza",
+          "category": "Storage",
+          "x": 0,
+          "z": -1.6,
+          "rotationY": 0,
+          "width": 1.55,
+          "depth": 0.42,
+          "height": 0.68,
+          "materialFinish": "White Oak",
+          "unitPrice": 790
+        },
+        {
+          "id": "item_mwokaxfx_eouci",
+          "catalogueId": "cat_plant_olive",
+          "name": "Architectural Olive Tree in Limestone Vessel",
+          "archetype": "plant",
+          "category": "Rugs & Decor",
+          "x": -1.9,
+          "z": -1.45,
+          "rotationY": 0,
+          "width": 0.56,
+          "depth": 0.56,
+          "height": 1.65,
+          "materialFinish": "Honed Travertine",
+          "unitPrice": 210
+        }
+      ],
+      "palette": [
+        {
+          "name": "Shoji Warm Ivory",
+          "hex": "#EFECE4",
+          "role": "Plaster Wall"
+        },
+        {
+          "name": "Natural White Oak",
+          "hex": "#C8AC85",
+          "role": "Dining Joinery"
+        },
+        {
+          "name": "Forest Sage",
+          "hex": "#4C6654",
+          "role": "Chair Upholstery"
+        },
+        {
+          "name": "Brushed Brass",
+          "hex": "#B69A64",
+          "role": "Linear Pendant"
+        }
+      ],
+      "optimizerRationale": "Centered trestle dining axis provides 1.25m pull-back clearance on all sides with serving credenza tucked along the north plane.",
+      "revisions": [],
+      "approvalStatus": "approved",
+      "approvalHistory": [
+        {
+          "id": "appr_2",
+          "authorName": "Claire Beaumont",
+          "authorRole": "client",
+          "message": "Approved sage dining chairs and linear brass fixture.",
+          "statusSnapshot": "approved",
+          "createdAt": "2026-11-20T05:52:15.308Z"
+        }
+      ],
+      "shareToken": "kyoto-dining-demo",
+      "updatedAt": "2026-11-20T05:52:15.308Z",
+      "createdAt": "2026-11-20T05:52:15.308Z"
+    },
+    {
+      "id": "proj_chelsea_bedroom",
+      "ownerId": "usr_designer_elena",
+      "ownerName": "Elena Vance",
+      "name": "Chelsea Sanctuary Suite",
+      "roomType": "Bedroom",
+      "stylePreference": "Quiet Luxury",
+      "budgetUsd": 5600,
+      "dimensions": {
+        "width": 4.6,
+        "depth": 4.2,
+        "height": 2.9
+      },
+      "constraints": {
+        "doorWall": "south",
+        "windowWall": "west",
+        "seatingCapacity": 2,
+        "workFromHome": false,
+        "accessiblePaths": true
+      },
+      "finishes": {
+        "wallColor": "#EAE5DC",
+        "floorMaterial": "smoked_walnut",
+        "lightingPreset": "evening_warm",
+        "lampIntensity": 1.25
+      },
+      "items": [
+        {
+          "id": "item_mwokaxfx_rynm3",
+          "catalogueId": "cat_rug_handwoven",
+          "name": "Siena Hand-Loomed Wool Area Rug (2.4 × 3.2m)",
+          "archetype": "rug",
+          "category": "Rugs & Decor",
+          "x": 0,
+          "z": 0.25,
+          "rotationY": 0,
+          "width": 3.1,
+          "depth": 2.3,
+          "height": 0.03,
+          "materialFinish": "Ivory Boucle",
+          "unitPrice": 590
+        },
+        {
+          "id": "item_mwokaxfx_58r97",
+          "catalogueId": "cat_bed_platform",
+          "name": "Solstice Upholstered Oak Platform Bed",
+          "archetype": "bed",
+          "category": "Bedroom",
+          "x": 0,
+          "z": -0.95,
+          "rotationY": 0,
+          "width": 1.78,
+          "depth": 2.15,
+          "height": 0.98,
+          "materialFinish": "Stone Linen",
+          "unitPrice": 1850
+        },
+        {
+          "id": "item_mwokaxfx_lefmn",
+          "catalogueId": "cat_nightstand",
+          "name": "Cove Floating-Base Nightstand",
+          "archetype": "nightstand",
+          "category": "Bedroom",
+          "x": -1.32,
+          "z": -1.65,
+          "rotationY": 0,
+          "width": 0.52,
+          "depth": 0.44,
+          "height": 0.52,
+          "materialFinish": "White Oak",
+          "unitPrice": 340
+        },
+        {
+          "id": "item_mwokaxfx_67zgp",
+          "catalogueId": "cat_nightstand",
+          "name": "Cove Floating-Base Nightstand",
+          "archetype": "nightstand",
+          "category": "Bedroom",
+          "x": 1.32,
+          "z": -1.65,
+          "rotationY": 0,
+          "width": 0.52,
+          "depth": 0.44,
+          "height": 0.52,
+          "materialFinish": "White Oak",
+          "unitPrice": 340
+        },
+        {
+          "id": "item_mwokaxfx_u2pob",
+          "catalogueId": "cat_floor_lamp",
+          "name": "Arc Brushed Brass & Linen Floor Lamp",
+          "archetype": "floor_lamp",
+          "category": "Lighting",
+          "x": 1.8,
+          "z": -1.55,
+          "rotationY": 0,
+          "width": 0.42,
+          "depth": 0.42,
+          "height": 1.72,
+          "materialFinish": "Brushed Brass",
+          "unitPrice": 380
+        },
+        {
+          "id": "item_mwokaxfx_rsm12",
+          "catalogueId": "cat_plant_olive",
+          "name": "Architectural Olive Tree in Limestone Vessel",
+          "archetype": "plant",
+          "category": "Rugs & Decor",
+          "x": -1.8,
+          "z": -1.55,
+          "rotationY": 0,
+          "width": 0.56,
+          "depth": 0.56,
+          "height": 1.65,
+          "materialFinish": "Honed Travertine",
+          "unitPrice": 210
+        }
+      ],
+      "palette": [
+        {
+          "name": "Stone Plaster",
+          "hex": "#EAE5DC",
+          "role": "Wall Envelope"
+        },
+        {
+          "name": "Smoked Walnut",
+          "hex": "#6F5038",
+          "role": "Flooring Plane"
+        },
+        {
+          "name": "Belgian Linen",
+          "hex": "#D7D1C5",
+          "role": "Headboard & Bedding"
+        },
+        {
+          "name": "Brushed Brass",
+          "hex": "#B69A64",
+          "role": "Task Lighting"
+        }
+      ],
+      "optimizerRationale": "Queen platform bed centered on solid north acoustic wall with symmetrical 0.85m side walkways.",
+      "revisions": [],
+      "approvalStatus": "draft",
+      "approvalHistory": [],
+      "shareToken": "chelsea-suite-demo",
+      "updatedAt": "2026-11-20T05:52:15.308Z",
+      "createdAt": "2026-11-20T05:52:15.308Z"
+    }
+  ]
+}

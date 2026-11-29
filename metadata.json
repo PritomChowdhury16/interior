@@ -1,0 +1,6 @@
+{
+  "name": "SPACE-GENIUS",
+  "description": "Intelligent AI Interior Design Architect combining structured space optimization, real-time 3D room editing, and transparent budget intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
